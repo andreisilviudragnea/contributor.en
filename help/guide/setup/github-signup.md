@@ -25,6 +25,6 @@ All third-party contributions to this project must be accompanied by a signed co
 
 >[!NOTE]
 >
->If you are an Adobe employee, we recommend that you go to `https://git.corp.adobe.com/adobedocs`, sign in using your LDAP account, and locate the content you want to edit. 
+>If you are an Adobe employee, we recommend that you go to `https://github.com/Adobe-Enterprise-Docs`, sign in using your Enterprise LDAP account (not your public Github.com account), and locate the content you want to edit. 
 >
 >You can then use either the minor (in-browser) or major (forking and local cloning) approach to editing articles and submitting pull requests.

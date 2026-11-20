@@ -11,7 +11,7 @@ This guide describes how you can contribute to Adobe enterprise help on Experien
 
 ## What is collaborative documentation?
 
-The technical documentation and enablement content for Adobe Experience Cloud and other Adobe Enterprise products are based on open source principles that uses GitHub, Markdown, and Adobe Experience Cloud solutions. 
+The technical documentation and enablement content for Adobe CX Enterprise and other Adobe Enterprise products are based on open source principles that uses GitHub, Markdown, and Adobe CX Enterprise solutions. 
 
 This open-source model improves content quality and communication between customers, documentation teams, and product teams. On every page you can now rate content usefulness, log issues, and even contribute content suggestions as Git pull requests (PRs). The Adobe documentation teams monitor the contributions and issues on a daily basis and make updates, tweaks and adjustments as necessary.
 
@@ -23,15 +23,15 @@ As a user of this material - regardless of if you are an employee, partner, cust
 * Report an issue against a specific page (requires Git login) &#10104;
 * Submit a quick edit through to authoring entire articles, complete with assets and code samples (requires Git login) &#10105;
 
-![Feedback](assets/feedback-options.png)
+![Feedback](assets/feedback-options-2026.png)
 
-These options appear at the bottom of the page a few second after it's opened. If you dismiss the feedback area, you can reload the page to bring it back.
+These options appear on the right side of the page a few seconds after it's opened.
 
 This guide outlines what you need to know to interact with and contribute to this material set.
 
 ## Rate the helpfulness of the page and write a comment
 
-A few seconds after you open a page, a feedback area appears at the bottom of the page. Click up or down to indicate whether the page was helpful.
+A few seconds after you open a page, a feedback area appears on the right side of the page. Click up or down to indicate whether the page was helpful.
 
 Feel free to leave a comment to provide additional feedback.
 
@@ -43,7 +43,7 @@ If you would like to provide more detailed feedback, making quick edits is a goo
 
    You only need to submit an Adobe CLA one time.
 
-1. In the feedback area that appears at the bottom of the article, click **[!UICONTROL Detailed feedback options]**, and then click **[!UICONTROL Suggest an edit]** to go to the markdown source file on GitHub.
+1. In the feedback area that appears on the right side of the article, click **[!UICONTROL Detailed feedback options]**, and then click **[!UICONTROL Suggest an edit]** to go to the markdown source file on GitHub.
 
    ![Edit this page icon](/help/guide/assets/feedback-suggest-edit.png)
 
@@ -75,7 +75,7 @@ That's all there is to it. Documentation team members will review and merge your
 
 Another easy way to let us know about a problem with a piece of content is to use **[!UICONTROL Report an issue]**.
 
-1. In the feedback area that appears at the bottom of the article, click **[!UICONTROL Detailed feedback options]**, and then click **[!UICONTROL Report an issue]** to go to the markdown source file on GitHub.
+1. In the feedback area that appears on the right side of the article, click **[!UICONTROL Detailed feedback options]**, and then click **[!UICONTROL Report an issue]** to go to the markdown source file on GitHub.
 
    ![Report issue](assets/feedback-report-issue.png)
 
@@ -106,4 +106,3 @@ The in-browser editing experience is best for minor or infrequent changes. If yo
 With a solution set as large as Adobe's, the documentation is always a work in progress. If you spot errors, log an issue, if you have suggestions on material please let us know. Tell us what information you were looking for. Let us know if you couldn't find what you needed, or if you had difficulty completing your task, please let us know how we can help you learn our solutions.
 
 Thanks from the Collaborative Documentation team and all the writers and content producers in Experience League. Thanks for your help.
-
